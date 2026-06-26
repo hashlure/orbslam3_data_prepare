@@ -1,0 +1,17 @@
+[06/14 15:01:56.247904][warning][35492][UsbEnumeratorLibusb.cpp:398] Failed to open USB device: error=Entity not found. Try again
+[06/14 15:01:56.300075][warning][35492][UsbEnumeratorLibusb.cpp:407] Failed to open USB device (Entity not found), skipping, info.serial and infName may be empty
+[06/14 15:01:56.300166][warning][35492][UsbEnumeratorLibusb.cpp:398] Failed to open USB device: error=Entity not found. Try again
+[06/14 15:01:56.362240][warning][35492][UsbEnumeratorLibusb.cpp:407] Failed to open USB device (Entity not found), skipping, info.serial and infName may be empty
+[06/14 15:01:56.362364][warning][35492][WinUsbPal.cpp:245] Found a usb port without interface url! drop it!(device url=\\?\USB#VID_2BC5&PID_0403#6&1E35038E&0&2#{A5DCBF10-6530-11D2-901F-00C04FB951ED} interface index=0)
+[06/14 15:01:56.364510][info][35492][DeviceManager.cpp:25] Current found device(s): (1)
+[06/14 15:01:56.364521][info][35492][DeviceManager.cpp:34] 	- Name: Bootloader device, PID: 0x0501, SN/ID: , Connection: USB2.0
+[06/14 15:01:56.364527][info][35492][DeviceManager.cpp:405] Enable net device enumeration: true
+[06/14 15:01:57.444134][info][35492][DeviceManager.cpp:25] Current device(s) list: (1)
+[06/14 15:01:57.444157][info][35492][DeviceManager.cpp:34] 	- Name: Bootloader device, PID: 0x0501, SN/ID: , Connection: USB2.0
+[06/14 15:01:57.655258][error][35492][WmfUvcDevicePort.cpp:435] setXu failed!
+[06/14 15:01:57.758743][error][35492][WmfUvcDevicePort.cpp:435] setXu failed!
+[06/14 15:01:57.868632][warning][35492][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 1000
+ - type: IO
+ - status: 1004

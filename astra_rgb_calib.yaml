@@ -1,0 +1,30 @@
+%YAML:1.0
+# Astra Pro RGB camera calibration
+# image_width and image_height must match the resolution used during calibration.
+camera_name: astra_pro_rgb
+image_width: 640
+image_height: 480
+
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [599.285843925, 0, 321.663895831, 0, 600.023678886, 237.033839446, 0, 0, 1]
+
+distortion_model: plumb_bob
+
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.0126170109321, 0.726077700091, 0.000847148609714, -0.00194211708615, -2.09554280087]
+
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [599.285843925, 0, 321.663895831, 0, 0, 600.023678886, 237.033839446, 0, 0, 0, 1, 0]
+
+reprojection_error_px: 0.240927626543

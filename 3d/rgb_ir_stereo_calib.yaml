@@ -1,0 +1,58 @@
+calibration_name: astra_pro_rgb_ir_depth_to_rgb
+
+image_width: 640
+image_height: 480
+
+depth_unit: millimeter
+translation_unit: meter
+
+pattern:
+  pattern_size_inner_corners: [10, 7]
+  square_size_m: 0.015
+
+metrics:
+  max_pair_error_px: 1.0
+  ir_rms_px: 1.2356548367395426
+  stereo_rms_px: 0.929760478844585
+
+rgb_camera:
+  camera_matrix:
+    - [599.2858439247175, 0.0, 321.66389583148333]
+    - [0.0, 600.0236788863373, 237.03383944638165]
+    - [0.0, 0.0, 1.0]
+
+  distortion_model: plumb_bob
+  distortion_coefficients:
+    - 0.012617010932105146
+    - 0.7260777000909987
+    - 0.0008471486097136128
+    - -0.0019421170861511402
+    - -2.095542800874432
+
+ir_depth_camera:
+  camera_matrix:
+    - [582.8002515815534, 0.0, 325.90928919899824]
+    - [0.0, 583.6585458181511, 236.67792125812363]
+    - [0.0, 0.0, 1.0]
+
+  distortion_model: plumb_bob
+  distortion_coefficients:
+    - -0.13158960424476565
+    - 0.66108461593195
+    - 0.002335690274567185
+    - 0.0014330404097109904
+    - -1.1768390959289154
+
+extrinsic:
+  transform_direction: ir_depth_to_rgb
+  equation: "p_rgb = R_rgb_from_ir * p_ir + T_rgb_from_ir"
+
+  R_rgb_from_ir:
+    - [0.9999559665849194, 0.0012195023743479987, 0.009304714137395342]
+    - [-0.0011975272839412124, 0.9999964817984994, -0.002366921846546057]
+    - [-0.00930756786834786, 0.00235567497384512, 0.9999539089257032]
+
+  T_rgb_from_ir:
+    - -0.017741751006543488
+    - -0.00007967279861741836
+    - -0.0016236126821081239

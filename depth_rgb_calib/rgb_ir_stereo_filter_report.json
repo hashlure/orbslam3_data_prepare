@@ -1,0 +1,679 @@
+{
+  "pair_dir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs",
+  "out_dir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs_filtered",
+  "max_pair_error": 1.0,
+  "ir_rms": 1.2356548367395426,
+  "stereo_rms": 0.929760478844585,
+  "K_ir": [
+    [
+      582.8002515815534,
+      0.0,
+      325.90928919899824
+    ],
+    [
+      0.0,
+      583.6585458181511,
+      236.67792125812363
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "D_ir": [
+    -0.13158960424476565,
+    0.66108461593195,
+    0.002335690274567185,
+    0.0014330404097109904,
+    -1.1768390959289154
+  ],
+  "K_rgb": [
+    [
+      599.2858439247175,
+      0.0,
+      321.66389583148333
+    ],
+    [
+      0.0,
+      600.0236788863373,
+      237.03383944638165
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "D_rgb": [
+    0.012617010932105146,
+    0.7260777000909987,
+    0.0008471486097136128,
+    -0.0019421170861511402,
+    -2.095542800874432
+  ],
+  "R_rgb_from_ir": [
+    [
+      0.9999559665849194,
+      0.0012195023743479987,
+      0.009304714137395342
+    ],
+    [
+      -0.0011975272839412124,
+      0.9999964817984994,
+      -0.002366921846546057
+    ],
+    [
+      -0.00930756786834786,
+      0.00235567497384512,
+      0.9999539089257032
+    ]
+  ],
+  "T_rgb_from_ir": [
+    -0.017741751006543488,
+    -7.967279861741836e-05,
+    -0.0016236126821081239
+  ],
+  "per_pair_errors": [
+    {
+      "idx": 0,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_000.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_000.png",
+      "error": 0.9563866990794568
+    },
+    {
+      "idx": 1,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_001.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_001.png",
+      "error": 0.2783291365367621
+    },
+    {
+      "idx": 2,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_002.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_002.png",
+      "error": 0.9231967098796955
+    },
+    {
+      "idx": 3,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_003.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_003.png",
+      "error": 0.269936304599396
+    },
+    {
+      "idx": 4,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_004.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_004.png",
+      "error": 1.0617472260709886
+    },
+    {
+      "idx": 5,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_005.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_005.png",
+      "error": 0.27253305284833323
+    },
+    {
+      "idx": 6,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_006.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_006.png",
+      "error": 0.6454621785952086
+    },
+    {
+      "idx": 7,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_007.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_007.png",
+      "error": 0.4548837199334585
+    },
+    {
+      "idx": 8,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_008.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_008.png",
+      "error": 0.5606382544427814
+    },
+    {
+      "idx": 9,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_009.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_009.png",
+      "error": 0.2673988797746004
+    },
+    {
+      "idx": 10,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_010.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_010.png",
+      "error": 0.7952139190206955
+    },
+    {
+      "idx": 11,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_011.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_011.png",
+      "error": 0.3406402391871939
+    },
+    {
+      "idx": 12,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_012.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_012.png",
+      "error": 0.9160911958660598
+    },
+    {
+      "idx": 13,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_013.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_013.png",
+      "error": 0.39625085465618115
+    },
+    {
+      "idx": 14,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_014.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_014.png",
+      "error": 0.7621851188465443
+    },
+    {
+      "idx": 15,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_015.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_015.png",
+      "error": 0.47093655245094834
+    },
+    {
+      "idx": 16,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_016.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_016.png",
+      "error": 0.6953266584640049
+    },
+    {
+      "idx": 17,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_017.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_017.png",
+      "error": 0.2349208282363491
+    },
+    {
+      "idx": 18,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_018.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_018.png",
+      "error": 1.0840187119675015
+    },
+    {
+      "idx": 19,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_019.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_019.png",
+      "error": 0.5040025465518645
+    },
+    {
+      "idx": 20,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_020.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_020.png",
+      "error": 2.47730747359826
+    },
+    {
+      "idx": 21,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_021.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_021.png",
+      "error": 0.39679946202018207
+    },
+    {
+      "idx": 22,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_022.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_022.png",
+      "error": 2.2500575323501044
+    },
+    {
+      "idx": 23,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_023.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_023.png",
+      "error": 0.3943945599762787
+    },
+    {
+      "idx": 24,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_024.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_024.png",
+      "error": 2.4943213735968315
+    },
+    {
+      "idx": 25,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_025.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_025.png",
+      "error": 0.40504470833194595
+    },
+    {
+      "idx": 26,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_026.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_026.png",
+      "error": 3.5196750629911415
+    },
+    {
+      "idx": 27,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_027.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_027.png",
+      "error": 0.6030603138911969
+    },
+    {
+      "idx": 28,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_028.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_028.png",
+      "error": 1.7881857175844558
+    },
+    {
+      "idx": 29,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_029.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_029.png",
+      "error": 0.3946981092900988
+    },
+    {
+      "idx": 30,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_030.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_030.png",
+      "error": 1.5300161846043685
+    },
+    {
+      "idx": 31,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_031.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_031.png",
+      "error": 0.4925087199512889
+    },
+    {
+      "idx": 32,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_032.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_032.png",
+      "error": 2.3937145508394284
+    },
+    {
+      "idx": 33,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_033.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_033.png",
+      "error": 0.4374407400530342
+    },
+    {
+      "idx": 34,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_034.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_034.png",
+      "error": 0.8267305342544943
+    },
+    {
+      "idx": 35,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_035.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_035.png",
+      "error": 0.28917048575632387
+    },
+    {
+      "idx": 36,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_036.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_036.png",
+      "error": 0.7381733433948913
+    },
+    {
+      "idx": 37,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_037.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_037.png",
+      "error": 0.30286057929613375
+    },
+    {
+      "idx": 38,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_038.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_038.png",
+      "error": 0.65880731441528
+    },
+    {
+      "idx": 39,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_039.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_039.png",
+      "error": 0.25959204328959445
+    },
+    {
+      "idx": 40,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_040.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_040.png",
+      "error": 0.76597747172024
+    },
+    {
+      "idx": 41,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_041.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_041.png",
+      "error": 0.2839976450297791
+    },
+    {
+      "idx": 42,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_042.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_042.png",
+      "error": 0.6712579494725214
+    },
+    {
+      "idx": 43,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_043.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_043.png",
+      "error": 0.3453231828084043
+    },
+    {
+      "idx": 44,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_044.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_044.png",
+      "error": 0.6878427172212483
+    },
+    {
+      "idx": 45,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_045.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_045.png",
+      "error": 0.2048195247239434
+    },
+    {
+      "idx": 46,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_046.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_046.png",
+      "error": 0.9134025348721844
+    },
+    {
+      "idx": 47,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_047.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_047.png",
+      "error": 0.2933042326273786
+    },
+    {
+      "idx": 48,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_048.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_048.png",
+      "error": 0.7980080036031556
+    },
+    {
+      "idx": 49,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_049.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_049.png",
+      "error": 0.28885116410229905
+    },
+    {
+      "idx": 50,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_050.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_050.png",
+      "error": 0.759642593648393
+    },
+    {
+      "idx": 51,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_051.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_051.png",
+      "error": 0.3664639192435221
+    },
+    {
+      "idx": 52,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_052.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_052.png",
+      "error": 0.7947130704909059
+    },
+    {
+      "idx": 53,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_053.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_053.png",
+      "error": 0.45607140655758666
+    },
+    {
+      "idx": 54,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_054.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_054.png",
+      "error": 0.7966430277388821
+    },
+    {
+      "idx": 55,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_055.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_055.png",
+      "error": 0.3463824667401898
+    },
+    {
+      "idx": 56,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_056.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_056.png",
+      "error": 0.8937922754851222
+    },
+    {
+      "idx": 57,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_057.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_057.png",
+      "error": 0.36882452976173424
+    },
+    {
+      "idx": 58,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_058.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_058.png",
+      "error": 0.8362753083542659
+    },
+    {
+      "idx": 59,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_059.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_059.png",
+      "error": 0.2876868426694399
+    },
+    {
+      "idx": 60,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_060.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_060.png",
+      "error": 0.8930869493340545
+    },
+    {
+      "idx": 61,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_061.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_061.png",
+      "error": 0.2540370786135603
+    },
+    {
+      "idx": 62,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_062.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_062.png",
+      "error": 1.1997486817256653
+    },
+    {
+      "idx": 63,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_063.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_063.png",
+      "error": 0.26781668888876287
+    },
+    {
+      "idx": 64,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_064.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_064.png",
+      "error": 0.9116686419202643
+    },
+    {
+      "idx": 65,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_065.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_065.png",
+      "error": 0.2690659519211194
+    },
+    {
+      "idx": 66,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_066.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_066.png",
+      "error": 1.0270272119398818
+    },
+    {
+      "idx": 67,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_067.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_067.png",
+      "error": 0.2352266035507715
+    },
+    {
+      "idx": 68,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_068.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_068.png",
+      "error": 1.004707448882978
+    },
+    {
+      "idx": 69,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_069.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_069.png",
+      "error": 0.2799763797578019
+    },
+    {
+      "idx": 70,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_070.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_070.png",
+      "error": 0.9410465745620814
+    },
+    {
+      "idx": 71,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_071.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_071.png",
+      "error": 0.3062839285550829
+    },
+    {
+      "idx": 72,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_072.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_072.png",
+      "error": 0.9654418527216424
+    },
+    {
+      "idx": 73,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_073.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_073.png",
+      "error": 0.46604956779953066
+    },
+    {
+      "idx": 74,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_074.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_074.png",
+      "error": 0.7883605786811213
+    },
+    {
+      "idx": 75,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_075.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_075.png",
+      "error": 0.27565870194844955
+    },
+    {
+      "idx": 76,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_076.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_076.png",
+      "error": 0.7857443706037006
+    },
+    {
+      "idx": 77,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_077.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_077.png",
+      "error": 0.22049956626694678
+    },
+    {
+      "idx": 78,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_078.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_078.png",
+      "error": 0.6170770587957662
+    },
+    {
+      "idx": 79,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_079.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_079.png",
+      "error": 0.2210966313977757
+    },
+    {
+      "idx": 80,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_080.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_080.png",
+      "error": 0.6577935334791779
+    },
+    {
+      "idx": 81,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_081.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_081.png",
+      "error": 0.1820942097067393
+    },
+    {
+      "idx": 82,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_082.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_082.png",
+      "error": 0.6222883026337565
+    },
+    {
+      "idx": 83,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_083.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_083.png",
+      "error": 0.34724691982064015
+    },
+    {
+      "idx": 84,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_084.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_084.png",
+      "error": 0.7675663294523654
+    },
+    {
+      "idx": 85,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_085.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_085.png",
+      "error": 0.2032198277186139
+    },
+    {
+      "idx": 86,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_086.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_086.png",
+      "error": 0.7693319917849658
+    },
+    {
+      "idx": 87,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_087.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_087.png",
+      "error": 0.21981728058695957
+    },
+    {
+      "idx": 88,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_088.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_088.png",
+      "error": 0.7393758462403256
+    },
+    {
+      "idx": 89,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_089.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_089.png",
+      "error": 0.22549918418818582
+    },
+    {
+      "idx": 90,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_090.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_090.png",
+      "error": 1.5173616663548046
+    },
+    {
+      "idx": 91,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_091.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_091.png",
+      "error": 0.2852861700281242
+    },
+    {
+      "idx": 92,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_092.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_092.png",
+      "error": 1.6224213902215794
+    },
+    {
+      "idx": 93,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_093.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_093.png",
+      "error": 0.30122092024674896
+    },
+    {
+      "idx": 94,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_094.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_094.png",
+      "error": 0.9967344522395846
+    },
+    {
+      "idx": 95,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_095.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_095.png",
+      "error": 0.3187507058747621
+    },
+    {
+      "idx": 96,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_096.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_096.png",
+      "error": 0.8019365392159874
+    },
+    {
+      "idx": 97,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_097.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_097.png",
+      "error": 0.2733652470148709
+    },
+    {
+      "idx": 98,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_098.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_098.png",
+      "error": 0.6151246020928877
+    },
+    {
+      "idx": 99,
+      "rgb": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\rgb_099.png",
+      "ir": "D:\\CS231N\\orbberc\\depth_rgb_calib\\rgb_ir_pairs\\ir_099.png",
+      "error": 0.300202385779446
+    }
+  ]
+}
